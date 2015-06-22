@@ -2,11 +2,7 @@
 
 Resources events are used to track your in-game economy. From setting up the event you will be able to see three types of events in the tool. Flow, the total balance from currency spent and rewarded. Sink is all currency spent on items, and lastly source, being all currency rewarded in game.
 
-To add a resource event call the following function:
-``` C#
-GameAnalytics.NewResourceEvent (GA_Resource.GAResourceFlowType flowType, string currency, float amount, string itemType, string itemId)
-```
-<br>
+
 
 Field        | Type    | Required  | Description
 ------------ | ------- | --------- | -------------
