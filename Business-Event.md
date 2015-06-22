@@ -2,11 +2,6 @@
 
 Business events are used to track IAP transactions with real money.
 
-Add a business event without store validation.
-``` C#
-GameAnalytics.NewBusinessEvent (string currency, int amount, string itemType, string itemId, string cartType)
-```
-
 > :information_source:  
 > Mobile games can be hacked and distributed illegally.  
 > Hacking an app will often involve faking/simulating all purchase requests. This will result in several Business events being sent to GameAnalytics for transactions that never occurred.
@@ -18,24 +13,13 @@ GameAnalytics.NewBusinessEvent (string currency, int amount, string itemType, st
 > For more information on purchase validation read [here](www.gameanalytics.com) TODO. 
 -->
 
-## Business Events with validation
 Receipt validation is supported for the following stores.
  - **App Store** (iOS)
  - **Google Play Store** (Android)
 
-<br>
-Add a business event with validation. Examples for iOS / Android.
-``` C#
-// Android
-GameAnalytics.NewBusinessEventGoolge (string currency, int amount, string itemType, string itemId, string cartType, string signature, string receipt)
+A Business event should be set up in Blueprint as shown below.
 
-// iOS - with receipt
-GameAnalytics.NewBusinessEventIOS (string currency, int amount, string itemType, string itemId, string cartType, string receipt)
-
-// iOS - with autoFetchReceipt
-GameAnalytics.NewBusinessEventIOSAutoFetchReceipt (string currency, int amount, string itemType, string itemId, string cartType)
-```
-<br>
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_simple_currency_purchase_with_attributes.png)
 
 Field            | Type    | Description | Example
 :--------------- | :------ | :------------- | :----------
