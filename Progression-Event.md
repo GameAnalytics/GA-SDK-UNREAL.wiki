@@ -2,19 +2,25 @@
 
 Progression events are used to measure player progression in the game. They follow a 3 tier hierarchy structure (world, level and phase) to indicate a player's path or place.
 
-To add a progression event call the following function:
-``` C#
-GameAnalytics.NewProgressionEvent (GA_Progression.GAProgressionStatus progressionStatus, string progression01, string progression02)
-```
-<br>
+A Business event should be set up in Blueprint as shown below.
+
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_progress_with_full_hierarchy_and_attributes.png)
+
+The Analytics Blueprint Library action used is “Record Progress with Full Hierarchy and Attributes”.
+
+Progress Type should be set to the status of added progression (must be "start", "complete" or "fail").
+
+Game Currency Amount should be set to the amount in cents (or the lowest currency denominator).
+
+The Progress Names array should contain the following values:
 
 Field        | Type    | Required  | Description
 ------------ | ------- | --------- | -------------
-progressionStatus    | enum     | yes       | Status of added progression (start, complete, fail).
 progression01        | string   | yes       | 1st progression (e.g. world01).
 progression02        | string   | no        | 2nd progression (e.g. level01).
 progression03        | string   | no        | 3rd progression (e.g. phase01).
-score                | int      | no        | The player's score.
+
+The Attributes array may contain an Analytics Event Attribute named "value", with an integer (can be used to track the player's score).
 
 <br>
 > :information_source:  
