@@ -21,17 +21,23 @@ A Business event should be set up in Blueprint as shown below.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_simple_currency_purchase_with_attributes.png)
 
+The Analytics Blueprint Library action used is “Record Simple Currency Purchase with Attributes”.
+
+Game Currency Type should be set to the currency code in ISO 4217 format.
+
+Game Currency Amount should be set to the amount in cents (or the lowest currency denominator).
+
+The Attributes array should contain the following Analytics Event Attributes:
+
 Field            | Type    | Description | Example
 :--------------- | :------ | :------------- | :----------
-currency         | string  | Currency code in ISO 4217 format. | USD
-amount           | integer | Amount in **cents**. | 99 is 0.99$
 itemType         | string  | The type / category of the item. | GoldPacks
 itemId           | string  | Specific item bought. | 1000GoldPack
 cartType         | string  | The game location of the purchase. | EndOfLevel
 
 <br>
 
-iOS Fields          | Type    | Description | Example
+iOS Fields       | Type    | Description    | Example
 :--------------- | :------ | :------------- | :----------
 receipt          | base64 string  | The App Store receipt. Nil allowed.<br>Read about App Store receipt [here](https://developer.apple.com/library/ios/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html). | nil
 
