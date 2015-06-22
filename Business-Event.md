@@ -40,6 +40,7 @@ cartType         | string  | The game location of the purchase. | EndOfLevel
 iOS Fields       | Type    | Description    | Example
 :--------------- | :------ | :------------- | :----------
 receipt          | base64 string  | The App Store receipt. Nil allowed.<br>Read about App Store receipt [here](https://developer.apple.com/library/ios/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html). | nil
+autoFetchReceipt | base64 string  |  May replace receipt. Attempts to locate the latest receipt in iOS native code and submit the event if found. iOS7+ only. | true
 
 <br>
   
@@ -47,13 +48,6 @@ Android Fields          | Type    | Description | Example
 :--------------- | :------ | :------------- | :----------
 signature          | base64 string  | INAPP_DATA_SIGNATURE.<br>Nil allowed.<br>Read about Android signature [here](http://developer.android.com/google/play/billing/billing_reference.html).| nil
 receipt          | base64 string  | INAPP_PURCHASE_DATA.<br>Nil allowed.<br>Read about Android receipt [here](http://developer.android.com/google/play/billing/billing_reference.html).| nil
-
-<br>
-### iOS with AutoFetchReceipt
-The method **NewBusinessEventIOSAutoFetchReceipt** will attempt to locate the latest receipt in iOS native code and submit the event if found. **iOS7+** only.
-
-> :warning:  
-> The method **NewBusinessEventIOSAutoFetchReceipt** will ignore business events on devices below **iOS7**. Specify the receipt manually to support older iOS versions.
 
 <br>
 > :information_source:  
