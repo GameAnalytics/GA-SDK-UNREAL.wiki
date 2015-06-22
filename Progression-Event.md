@@ -10,8 +10,6 @@ The Analytics Blueprint Library action used is “Record Progress with Full Hier
 
 Progress Type should be set to the status of added progression (must be "start", "complete" or "fail").
 
-Game Currency Amount should be set to the amount in cents (or the lowest currency denominator).
-
 The Progress Names array should contain the following values:
 
 Field        | Type    | Required  | Description
