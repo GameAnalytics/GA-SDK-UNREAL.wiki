@@ -11,7 +11,7 @@ PLATFORM BUILDS
 - [iOS Build](iOS Build)
 - [Android Build](Android Build)
 
-ADDING EVENTS
+BLUEPRINT
 ----------------------------------
 - [About](About Events)  
 - [Business](Business Event)  
