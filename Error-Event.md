@@ -10,7 +10,7 @@ The Analytics Blueprint Library action used is â€œRecord Error with Attributesâ€
 
 Error should be set to the severity of the error recorded (must be "debug", "info", "warning", "error" or "critical").
 
-
+The Attributes array should contain an Analytics Event Attribute named "message" with additional error information.
 
 <br>
 > :information_source:  
