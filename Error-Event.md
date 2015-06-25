@@ -2,16 +2,15 @@
 
 Used to track custom error events in the game. You can group the events by severity level and attach a message.
 
-To add a custom error event call the following function:
-``` C#
-GameAnalytics.NewErrorEvent (GA_Error.GAErrorSeverity severity, string message)
-```
-<br>
+An Error event should be set up in Blueprint as shown below.
 
-Field        | Type    | Required  | Description
------------- | ------- | --------- | -------------
-severity     | enum    | yes       | Severity of error (critical, debug, error, info, warning).
-message      | string  | yes       | Error message (Optional, can be nil).
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_error_with_attributes.png)
+
+The Analytics Blueprint Library action used is “Record Error with Attributes”.
+
+Error should be set to the severity of the error recorded (must be "debug", "info", "warning", "error" or "critical").
+
+
 
 <br>
 > :information_source:  
