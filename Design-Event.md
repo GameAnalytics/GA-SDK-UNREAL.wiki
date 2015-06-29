@@ -2,16 +2,17 @@
 
 Used to track any type of design event that you want to measure i.e. GUI elements or tutorial steps. Custom dimensions are not supported for design events.
 
-To add a design event call the following function:
-``` C#
-GameAnalytics.NewDesignEvent (string eventName, float eventValue)
-```
-<br>
+Here are two examples of how to set up a design event in Blueprint.
 
-Field        | Type       | Required  | Description
------------- | ---------- | --------- | -------------
-eventName    | string     | yes       | String can consist of 1 to 5 segments. Segments are seperated by ':' and segments can have a max length of 32. (e.g. segment1:anotherSegment:gold).
-eventValue   | float      | no        | Number value of event.
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_event.png)
+
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_event_with_attributes.png)
+
+The Analytics Blueprint Library actions that can be used to send Design events are: “Record Event”, “Record Event with Attribute” and “Record Event with Attributes”.
+
+For "Record Event" the Event Name is used to identify the event. Otherwise Attribute Name is used to identify the event, and the Attribute Value (which must be a float) is used as the event's number value.
+
+The event name is a String which can consist of 1 to 5 segments. Segments are seperated by ':' and segments can have a max length of 32. (e.g. segment1:anotherSegment:gold).
 
 <br>
 > :information_source:  
