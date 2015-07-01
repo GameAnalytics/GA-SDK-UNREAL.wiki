@@ -1,4 +1,4 @@
-## About Events
+## Start Session
 
 To initialize the GameAnalytics SDK in Blueprint you must first call The Analytics Blueprint Library action called "Start Session".
 
