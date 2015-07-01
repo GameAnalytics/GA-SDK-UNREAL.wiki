@@ -15,6 +15,3 @@ Age must be set to the player's birth year (f.x. 1984).
 > :information_source:  
 > For more information on tracking player age go here link.
 -->
-
-<br><br>
-[**NEXT &nbsp;→**](Playmaker)
