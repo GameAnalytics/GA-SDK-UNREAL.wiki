@@ -10,7 +10,7 @@ Here are two examples of how to set up Design events in Blueprint.
 
 The Analytics Blueprint Library actions that can be used to send Design events are: “Record Event”, “Record Event with Attribute” and “Record Event with Attributes”.
 
-For "Record Event" the Event Name is used to identify the event. Otherwise Attribute Name is used to identify the event, and the Attribute Value (which must be a float) is used as the event's number value.
+For "Record Event" the Event Name is used to identify the event. Otherwise Attribute Name is used to identify the event, and the Attribute Value (which must be a float) is used as the event's number value. This means that you can send multiple events with “Record Event with Attributes”, as shown in the example above.
 
 The event name is a String which can consist of 1 to 5 segments. Segments are seperated by ':' and segments can have a max length of 32. (e.g. segment1:anotherSegment:gold).
 
