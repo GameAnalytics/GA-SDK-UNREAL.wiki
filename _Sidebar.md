@@ -14,7 +14,7 @@ PLATFORM BUILDS
 BLUEPRINT
 ----------------------------------
 - [About](About Events)
-- [Start](Start Session)  
+- [Start Session](Start)  
 - [Business](Business Event)  
 - [Resource](Resource Event)  
 - [Progression](Progression Event)  
