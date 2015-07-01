@@ -45,7 +45,7 @@ During gameplay it is possible to set values for 3 different custom dimensions. 
 When submitting resource events you specify a **resource currency** and **resource item type**. It is needed to specify a whitelist for each of these. You cannot submit a resource event using other values than specified here.
 
 <br>
-####Debug Settings
+####Debug
 The SDK is designed to be as silent as possible and use few resources. You will therefore not get much information by default when actions or errors occur.  
 
 The SDK consist of Unity code (C# wrapper) that call code inside some native libraries (iOS / Android). When playing in the editor the native code is **not** compiled/used. To get the detailed console output  **generated from native code** it is needed to compile/launch the game in native.
