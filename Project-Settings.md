@@ -1,21 +1,14 @@
 ##Project Settings  
-To access settings you need to locate and select the **Settings** gameobject. Settings can be found under Resources/GameAnalytics or by going to the menu **Window → GameAnalytics → Select Settings**.
+To access the GameAnalytics settings you need to go to **Project Settings** and select the GameAnalytics plugin.
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/select_settings.png)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/setup.png)
 
 <br>
-##Account
-On the account tab you can **sign up** or **login** to a GameAnalytics account directly in the editor.
+######Account
+On the account tab you can **login** to a GameAnalytics account directly in the editor.
 
 > :information_source: <br>
 > Read [here](Sign up and login) about signup and login through the editor.
-
-<br>
-##Setup
-In the Setup tab you specify the **game keys** and the **build** version.  
-Additionally you can configure available **custom dimensions** and **resource types**.
-
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/setup.png)
 
 <br>
 ######Game Key + Secret Key
