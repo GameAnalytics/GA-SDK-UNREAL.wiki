@@ -1,7 +1,7 @@
 ##Project Settings  
 To access the GameAnalytics settings you need to go to **Project Settings** and select the GameAnalytics plugin.
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/setup.png)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/project_settings.png)
 
 <br>
 ######Account
