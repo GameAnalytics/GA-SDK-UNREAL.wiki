@@ -18,4 +18,4 @@ Games are different and therefore the events that will make sense will be differ
 > You will get the most benefit of GameAnalytics when understanding **what** and **how** to track.
 
 <br><br>
-[**NEXT &nbsp;→**](Business Event)
+[**NEXT &nbsp;→**](Start)
