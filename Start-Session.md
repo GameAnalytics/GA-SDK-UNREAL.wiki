@@ -1,21 +1,10 @@
 ## About Events
 
-An event should be added when **an important action** is happening in your game.
-Some very frequent events should be aggregated locally (sum) during a level and then submitted in one event (like coin pickups). 
-    
-GameAnalytics cover general areas.
- - **monetization** (business)
- - **virtual economy** (resource)
- - **progression**  
-  
-But also provide more flexibility in the **design** event.
+To initialize the GameAnalytics SDK in Blueprint you must first call The Analytics Blueprint Library action called "Start Session".
 
-Games are different and therefore the events that will make sense will be different.  
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/start_session.png)
 
-<br>
-> :information_source:  
-> Read more about events [here](http://www.gameanalytics.com/docs/ga-data/).<br>
-> You will get the most benefit of GameAnalytics when understanding **what** and **how** to track.
+You should call this action before sending any events.
 
 <br><br>
 [**NEXT &nbsp;→**](Business Event)
