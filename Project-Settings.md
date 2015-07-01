@@ -48,11 +48,6 @@ When submitting resource events you specify a **resource currency** and **resour
 ####Debug
 The SDK is designed to be as silent as possible and use few resources. You will therefore not get much information by default when actions or errors occur.  
 
-######Info Log Editor
-When playing in the editor you will get output whenever an event is **added from Unity code**. It will **not** submit (from native code) as this part of the SDK is not compiled when playing in the editor. The events are not validated yet and you will therefore not get any errors related to validation or authentication.  
-> :information_source:
-> Use editor debugging when implementing events into your game to verify events are called at the correct place and with the intended data.
-
 <br>
 ######Info Log Build
 The **info log** will output basic information about what is happening when your game is built for native.
