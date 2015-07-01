@@ -27,9 +27,4 @@ ADDITIONAL CALLS
 - [Set Gender](Set Gender)  
 - [Set Birth Year](Set Birth Year)
 
-Extras
-----------------------------------
-- [Playmaker](Playmaker)
-- [Unity Script (JS)](Unity Script (JS))
-
 <hr>
