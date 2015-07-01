@@ -1,6 +1,6 @@
 ##Design Events
 
-Used to track any type of design event that you want to measure f.x. GUI elements or tutorial steps. Custom dimensions are not supported for design events.
+Used to track any type of design event that you want to measure, f.x. GUI elements or tutorial steps. Custom dimensions are not supported for design events.
 
 Here are two examples of how to set up Design events in Blueprint.
 
