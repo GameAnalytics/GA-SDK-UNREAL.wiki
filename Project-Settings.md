@@ -38,10 +38,6 @@ During gameplay it is possible to set values for 3 different custom dimensions. 
 When submitting resource events you specify a **resource currency** and **resource item type**. It is needed to specify a whitelist for each of these. You cannot submit a resource event using other values than specified here.
 
 <br>
-####Debug
-The SDK is designed to be as silent as possible and use few resources. You will therefore not get much information by default when actions or errors occur.  
-
-<br>
 ######Info Log Build
 The **info log** will output basic information about what is happening when your game is built for native.
 
