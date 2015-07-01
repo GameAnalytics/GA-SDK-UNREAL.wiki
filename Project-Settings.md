@@ -45,31 +45,6 @@ During gameplay it is possible to set values for 3 different custom dimensions. 
 When submitting resource events you specify a **resource currency** and **resource item type**. It is needed to specify a whitelist for each of these. You cannot submit a resource event using other values than specified here.
 
 <br>
-##Advanced
-
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/advanced.png)  
-
-####Advanced Settings
-
-<br>
-######Submit Errors
-Enable this to catch error and exception messages within Unity when the game is running and submit them to GameAnalytics. This is useful for discovering unforeseen issues after the game has been launched. It will submit an `error` event using the type **error**, **warning** or **critical**.  
-
-> :information_source:  
-> After a game has been launched it will only send a maximum of **10** error events automatically. Some games can generate a lot of exceptions and this cap will prevent degraded performance and unintended bandwidth usage.  
-
-<br>
-######Submit Average FPS
-Enable this to calculate and submit average FPS automatically.
-The frame rendering will be monitored during an interval of **20** seconds. Then a **design** event called **GA:AverageFPS** is submitted with the average FPS as a value.
-
-<br>
-######Submit Critical FPS
-The **average** FPS is useful for general performance overview, but it will not detect critical FPS **drops**. These drops are often more noticeable by players versus a low (but steady) average FPS.  
-
-Enable the **critical fps** detection to submit an event when sudden drops in FPS are detected. This is done by calculating average FPS over the last second. If this should drop below **10** it will register this occurrence internally. After **20** seconds it will select the lowest critical FPS registered (if any) and submit a **design** event called **GA:CriticalFPS** with the critical average FPS.
-
-<br>
 ####Debug Settings
 The SDK is designed to be as silent as possible and use few resources. You will therefore not get much information by default when actions or errors occur.  
 
