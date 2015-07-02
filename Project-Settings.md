@@ -5,9 +5,9 @@ To access the GameAnalytics settings you need to go to **Project Settings** and 
 
 <br>
 ######Account
-On the account tab you can **login** to a GameAnalytics account directly in the editor. If you do not already have a GameAnalytics account please go here.
+On the account tab you can **login** to a GameAnalytics account directly in the editor. If you do not already have a GameAnalytics account you can sign up [here](http://go.gameanalytics.com/signup).
 
-By logging 
+Login through the Project Settings allows you to select your studio and game for each platform, to automatically retrieve your game keys.
 
 <br>
 ######Game Key + Secret Key
