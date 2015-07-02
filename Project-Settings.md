@@ -47,4 +47,4 @@ The **verbose log** will output the event JSON data that is being sent to the Ga
 
 
 <br><br>
-[**NEXT &nbsp;→**](GameAnalytics object)
+[**NEXT &nbsp;→**](iOS Build)
