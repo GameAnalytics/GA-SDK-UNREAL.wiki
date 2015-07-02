@@ -4,7 +4,7 @@ To initialize the GameAnalytics SDK in Blueprint you must first call The Analyti
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/start_session.png)
 
-You should call this action before sending any events.
+Note that you should call this action before sending any events.
 
 > :information_source:  
 > The Start Session action alone is enough to track general user metrics such as DAU (Daily Active Users), MAU (Monthly Active Users), Retention, etc.
