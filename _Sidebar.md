@@ -2,7 +2,7 @@
 SETUP
 ----------------------------------
 - [Download and Installation](Download and Installation)
-- [Sign up and login](Sign up and login)  
+- [Login](Login)  
 - [Project Settings](Project Settings)
 
 PLATFORM BUILDS
