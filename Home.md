@@ -12,8 +12,7 @@ If you have any feedback / questions / bugreports then please do not hesitate to
 
 <br>
 > :information_source:<br>
-> This release of the Unity SDK include only support for **iOS** and **Android**.<br>
-> The prior V1 Unity SDK is still functional and available [here](http://download.gameanalytics.com/unity/UnityWrapper.unitypackage).<br>
+> This release of the Unreal SDK only includes support for **iOS** and **Android**.<br>
 > Read [more](http://www.gameanalytics.com/update/) about our launch of the new events (V2).
 
 <br><br>
