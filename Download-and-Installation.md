@@ -24,4 +24,4 @@ Look in the **Window** menu in the Editor and there will be a **GameAnalytics** 
 Unity might need a few seconds to process the new files before the menu show up.
 
 <br><br>
-[**NEXT &nbsp;→**](Settings)
+[**NEXT &nbsp;→**](Project Settings)
