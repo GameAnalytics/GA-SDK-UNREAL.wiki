@@ -1,6 +1,6 @@
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) GA-SDK-UNITY
 ==================================
-Documentation for the GameAnalytics SDK for **Unity**.
+Documentation for the GameAnalytics SDK for **Unreal**.
 
 >:bulb:  
 > Do you have your game registered at the GameAnalytics website?  
