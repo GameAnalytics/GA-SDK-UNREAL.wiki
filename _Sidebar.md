@@ -4,7 +4,6 @@ SETUP
 - [Download and Installation](Download and Installation)
 - [Sign up and login](Sign up and login)  
 - [Project Settings](Project Settings)
-- [GameAnalytics object](GameAnalytics object)
 
 PLATFORM BUILDS
 ----------------------------------
