@@ -18,9 +18,6 @@ BLUEPRINT
 - [Progression](Progression Event)  
 - [Error](Error Event)  
 - [Design](Design Event)
-
-ADDITIONAL CALLS
-----------------------------------
 - [Set Custom Dimension](Set Custom Dimension)
 - [Set Facebook Id](Set Facebook Id)  
 - [Set Gender](Set Gender)  
