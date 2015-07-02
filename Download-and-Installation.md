@@ -22,5 +22,6 @@ Unzip files and copy them all into the "Assets" folder in your Unity project.
 Look in the **Window** menu in the Editor and there will be a **GameAnalytics** entry.  
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/select_settings.png)  
 Unity might need a few seconds to process the new files before the menu show up.
+
 <br><br>
 [**NEXT &nbsp;→**](Login)
