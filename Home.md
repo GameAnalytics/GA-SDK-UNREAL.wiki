@@ -1,4 +1,4 @@
-![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) GA-SDK-UNITY
+![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) GA-SDK-UNREAL
 ==================================
 Documentation for the GameAnalytics SDK for **Unreal**.
 
