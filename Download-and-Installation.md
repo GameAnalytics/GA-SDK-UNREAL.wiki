@@ -11,11 +11,8 @@ Restart the Unreal Editor and open the plugins menu (Tools > Plugins). Under Ana
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/import.png)  
 
 Finally, add the following to your project’s **DefaultEngine.ini** file (found in the Config folder):
-`
-[Analytics]`
-`
-ProviderModuleName=GameAnalytics
-`
+`[Analytics]`<br>
+`ProviderModuleName=GameAnalytics`
 
 ##Repository download
 You can also download all the files directly from the repository. Use the "Download ZIP" button.
