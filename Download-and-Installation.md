@@ -1,11 +1,5 @@
-GameAnalytics Unity SDK is available either as a **Unity package** or directly from the Github repository.
-
-> :warning:   
-> The Unity package importer can only add/update files and deprecated files might remain. If you experience any issues then perform a **clean** import. <br>
-> Do this by deleting the old version of the package files from your project before importing.
-
-##Unity package download
-Download the latest package directly from our servers.  
+##Unreal plugin download
+Download the latest version of our plugin directly from our servers.  
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](http://download.gameanalytics.com/unity/GA_SDK_UNITY.unitypackage) 
 
 In the Unity editor go to  **Assets** > **Import Package** > **Custom Package**.  
