@@ -12,8 +12,8 @@ Restart the Unreal Editor and open the plugins menu (Tools > Plugins). Under Ana
 
 Finally, add the following to your project’s **DefaultEngine.ini** file (found in the Config folder):
 `
-[Analytics]
-
+[Analytics]`
+`
 ProviderModuleName=GameAnalytics
 `
 
