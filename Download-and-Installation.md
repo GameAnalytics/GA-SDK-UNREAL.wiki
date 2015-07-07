@@ -6,7 +6,7 @@ Navigate to your Unreal Engine 4 directory and unpack the GameAnalytics folder u
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/directory.png)  
 
-Restart the Unreal Editor and open the plugins menu (Tools > Plugins). Under Analytics enable the GameAnalytics plugin (and the Blueprint Analytics Framework if you are using blueprint). You will be prompted to restart the editor again.
+Restart the Unreal Editor and open the Plugins menu (Window > Plugins). Under Analytics enable the GameAnalytics plugin (and the Blueprint Analytics Framework if you are using blueprint). You will be prompted to restart the editor again.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/enable_plugin.png)  
 
