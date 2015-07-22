@@ -1,6 +1,6 @@
 ##Unreal plugin download
 Download the latest version of our plugin directly from our servers.  
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](http://download.gameanalytics.com/unity/GA_SDK_UNITY.unitypackage) 
+[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](http://download.gameanalytics.com/) 
 
 Navigate to your Unreal Engine 4 directory and unpack the GameAnalytics folder under: **\Engine\Plugins\Runtime\Analytics**
 
