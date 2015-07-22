@@ -1,8 +1,9 @@
-##Unreal plugin download
-Download the latest version of our plugin directly from our servers.  
+##Download
+Download the latest version of our plugin from this repository.  
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](http://download.gameanalytics.com/) 
 
-Navigate to your Unreal Engine 4 directory and unpack the GameAnalytics folder under: **\Engine\Plugins\Runtime\Analytics**
+##Install
+Navigate to your Unreal Engine 4 directory and place the GameAnalytics folder under: **\Engine\Plugins\Runtime\Analytics**
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/directory.png)  
 
@@ -13,9 +14,6 @@ Restart the Unreal Editor and open the Plugins menu (Window > Plugins). Under An
 Finally, add the following to your project’s **DefaultEngine.ini** file (found in the Config folder):
 `[Analytics]`<br>
 `ProviderModuleName=GameAnalytics`
-
-##Repository download
-You can also download all the files directly from the repository. Use the "Download ZIP" button.
 
 <br><br>
 [**NEXT &nbsp;→**](Project Settings)
