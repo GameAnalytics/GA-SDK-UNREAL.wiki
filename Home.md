@@ -1,6 +1,8 @@
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) GA-SDK-UNREAL
 ==================================
-Documentation for the GameAnalytics SDK for **Unreal**.
+Documentation for the GameAnalytics SDK for **Unreal**.  
+<br>
+Plugin **NOT** available yet. Announced when it's ready.  
 
 >:bulb:  
 > Do you have your game registered at the GameAnalytics website?  
