@@ -2,8 +2,11 @@
 ==================================
 Documentation for the GameAnalytics SDK for **Unreal**.  
 <br>
+<br>
 Plugin **NOT** available yet. Announced when it's ready.  
+==================================
 
+<br>
 >:bulb:  
 > Do you have your game registered at the GameAnalytics website?  
 > Head over [here](http://go.gameanalytics.com/signup) and get your game keys!
