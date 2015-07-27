@@ -11,7 +11,7 @@ Restart the Unreal Editor and open the Plugins menu (Window > Plugins). Under An
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/enable_plugin.png)  
 
-Finally, add the following to your project’s **DefaultEngine.ini** file (found in the Config folder):
+Finally, add the following to your project’s **DefaultEngine.ini** file (found in the Config folder):<br>
 `[Analytics]`<br>
 `ProviderModuleName=GameAnalytics`
 
