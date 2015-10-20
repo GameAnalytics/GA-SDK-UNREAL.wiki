@@ -18,7 +18,7 @@ Receipt validation is supported for the following stores.
 
 A Business event should be set up in Blueprint as shown below.
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_simple_currency_purchase_with_attributes.png)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_simple_currency_purchase_with_attributes.png?cache=1)
 
 The Analytics Blueprint Library action used is “Record Simple Currency Purchase with Attributes”.
 
