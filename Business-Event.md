@@ -43,13 +43,6 @@ receipt          | base64 string  | The App Store receipt. Nil allowed.<br>Read 
 autoFetchReceipt | base64 string  |  May replace receipt. Attempts to locate the latest receipt in iOS native code and submit the event if found. iOS7+ only. | true
 
 <br>
-  
-Android Fields          | Type    | Description | Example
-:--------------- | :------ | :------------- | :----------
-signature          | base64 string  | INAPP_DATA_SIGNATURE.<br>Nil allowed.<br>Read about Android signature [here](http://developer.android.com/google/play/billing/billing_reference.html).| nil
-receipt          | base64 string  | INAPP_PURCHASE_DATA.<br>Nil allowed.<br>Read about Android receipt [here](http://developer.android.com/google/play/billing/billing_reference.html).| nil
-
-<br>
 > :information_source:  
 > Read more information about the business event [here](http://www.gameanalytics.com/docs/ga-data/).
 
