@@ -15,7 +15,6 @@ Business events are used to track IAP transactions with real money.
 
 Receipt validation is supported for the following stores.
  - **App Store** (iOS)
- - **Google Play Store** (Android)
 
 A Business event should be set up in Blueprint as shown below.
 
