@@ -10,10 +10,6 @@ Documentation for the GameAnalytics SDK for **Unreal Engine**.
 For more information about the **GameAnalytics** service please read our [support](http://support.gameanalytics.com/hc) pages.<br>
 If you have any feedback / questions / bugreports then please do not hesitate to [contact](http://support.gameanalytics.com/hc/en-us/requests/new) our friendly support ninjas. :couple: 
 
-<br>
-> :information_source:<br>
-> This release of the Unreal SDK only includes support for **iOS**.<br>
-
 <br><br>
 [**NEXT &nbsp;→**](Download and Installation)
 
