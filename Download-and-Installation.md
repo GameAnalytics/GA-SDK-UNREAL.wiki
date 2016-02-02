@@ -1,6 +1,6 @@
 ##Download
 Download the latest version of our plugin from this repository.  
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](http://download.gameanalytics.com/) 
+[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](https://github.com/GameAnalytics/GA-SDK-UNREAL/archive/master.zip) 
 
 ##Install
 Navigate to your Unreal Engine 4 directory and place the GameAnalytics folder under: **\Engine\Plugins\Runtime\Analytics**
