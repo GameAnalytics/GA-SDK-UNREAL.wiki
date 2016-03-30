@@ -4,12 +4,17 @@ Download the latest version of our plugin from this repository.
 
 ##Install
 
-####Full source version of Unreal Engine (Engine plugin)
+####Using full source version of Unreal Engine (Engine plugin)
 Navigate to your Unreal Engine 4 directory and place the GameAnalytics folder under: **\Engine\Plugins\Runtime\Analytics**
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/directory.png)  
 
-Compile the engine.
+Compile the engine with the new plugin.
+
+####Not using full source version of Unreal Engine (Project plugin)
+If a **Plugins** subfolder doesn't exist inside your project folder create one. Place the GameAnalytics folder inside the **Plugins** folder. Compile the project.
+
+<br>
 
 Restart the Unreal Editor and open the Plugins menu (Window > Plugins). Under Analytics enable the GameAnalytics plugin (and the Blueprint Analytics Framework if you are using blueprint). You will be prompted to restart the editor again.
 
