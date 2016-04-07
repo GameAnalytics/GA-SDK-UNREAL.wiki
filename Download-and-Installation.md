@@ -43,7 +43,7 @@ You will be prompted to restart the editor again.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/enable_plugin.png)  
 
-Finally, add the following to your project’s **DefaultEngine.ini** file located in the Config folder).  
+Finally, add the following to your project’s **DefaultEngine.ini** file located in the Config folder.  
 
 ```
 [Analytics]
