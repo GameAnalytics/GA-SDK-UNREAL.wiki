@@ -4,28 +4,51 @@ Download the latest version of our plugin from this repository.
 
 ##Install
 
-####Using full source version of Unreal Engine (Engine plugin)
-Navigate to your Unreal Engine 4 directory and place the GameAnalytics folder under: **\Engine\Plugins\Runtime\Analytics**
+There are 2 ways of installing the plugin.
+
+- Integrating into the engine **full source version** (editor compiling)
+- Installing into a **specific project** (using pre-compiled editor)  
+
+<br>
+####Integrating into the engine full source version (editor compiling)
+
+When using the full source version you compile the Unreal Editor yourself. It is possible to add the plugin at this stage to be **part of the engine** and available for all projects created using that compiled version.   
+
+To do this navigate to your Unreal Engine 4 directory and place the **GameAnalytics** folder inside the folder **\Engine\Plugins\Runtime\Analytics**
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/directory.png)  
 
-Compile the engine with the new plugin.
-
-####Not using full source version of Unreal Engine (Project plugin)
-If a **Plugins** subfolder doesn't exist inside your project folder create one. Place the GameAnalytics folder inside the **Plugins** folder. Compile the project.
-
->:warning:
-> The project has to be a C++ project for the plugin to work.
+Then compile the Engine Editor and the plugin is available.  
 
 <br>
+####Installing into a specific project (using pre-compiled editor)
+A pre-compiled editor can be downloaded through the [Epic Games Launcher](https://www.unrealengine.com/) or built from source. When GameAnalytics is not part of the editor it needs to be **added to the specific project**.
 
-Restart the Unreal Editor and open the Plugins menu (Window > Plugins). Under Analytics enable the GameAnalytics plugin (and the Blueprint Analytics Framework if you are using blueprint). You will be prompted to restart the editor again.
+Add the **GameAnalytics** folder to a **\Plugins** subfolder in your **specific project** folder. If this **Plugins** subfolder doesn't exist then create one.
+ 
+Finally compile the project.  
+
+> :information_source:  
+> The project has to be a C++ project for the plugin to work.  
+
+<br>
+####Activating the plugin
+
+- Restart the Unreal Editor
+- Open the Plugins menu (Window > Plugins)
+- Under Analytics enable the **GameAnalytics** plugin
+- Also enable the Blueprint Analytics Framework (if you are using blueprint)
+
+You will be prompted to restart the editor again.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/enable_plugin.png)  
 
-Finally, add the following to your project’s **DefaultEngine.ini** file (found in the Config folder):<br>
-`[Analytics]`<br>
-`ProviderModuleName=GameAnalytics`
+Finally, add the following to your project’s **DefaultEngine.ini** file located in the Config folder).  
+
+```
+[Analytics]
+ProviderModuleName=GameAnalytics
+```  
 
 <br><br>
 [**NEXT &nbsp;→**](Project Settings)
