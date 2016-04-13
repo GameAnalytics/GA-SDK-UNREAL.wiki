@@ -15,9 +15,9 @@ The Attributes array should contain the following Analytics Event Attributes:
 Field        | Type    | Required  | Description
 ------------ | ------- | --------- | -------------
 flowType     | enum    | yes       | Add (source) or substract (sink) resource.
-currency     | string  | yes       | One of the available currencies set in GA_Settings (Setup tab).<br>This string can only contain [A-Za-z] characters.
+currency     | string  | yes       | One of the available currencies set in Project Settings for the GameAnalytics plugin.<br>This string can only contain [A-Za-z] characters.
 amount       | float   | yes       | Amount sourced or sinked.
-itemType     | string  | yes       | One of the available item types set in GA_Settings (Setup tab).
+itemType     | string  | yes       | One of the available item types set in Project Settings for the GameAnalytics plugin.
 
 <br>
 > :warning:<br>
