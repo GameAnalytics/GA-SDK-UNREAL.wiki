@@ -1,6 +1,6 @@
 ##Marketplace Installation
 * Open the Epic Games Launcher
-* Click on Martketplace
+* Click on Marketplace
 * Search for 'GameAnalytics'
 * Click on the GameAnalytics plugin
 * Click on the 'Free' button and accept the terms and conditions
