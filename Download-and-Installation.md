@@ -4,12 +4,13 @@ Download the latest version of our plugin from this repository.
 
 ##Install
 
-There are 2 ways of installing the plugin.
+There are 2 ways of installing the plugin manually.
 
 - Integrating into the engine **full source version** (editor compiling)
 - Installing into a **specific project** (using pre-compiled editor)  
 
-<br>
+For guidelines on how to install the plugin though Marketplace click [here](Marketplace installation)
+
 ####Integrating into the engine full source version (editor compiling)
 
 When using the full source version you compile the Unreal Editor yourself. It is possible to add the plugin at this stage to be **part of the engine** and available for all projects created using that compiled version.   
