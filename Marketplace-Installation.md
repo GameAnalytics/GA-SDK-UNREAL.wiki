@@ -1,4 +1,12 @@
-sadas
+##Installation
+* Open the Epic Games Launcher
+* Click on Martketplace
+* Search for 'GameAnalytics'
+* Click on the GameAnalytics plugin
+* Click on the 'Free' button and accept the terms and conditions
+* Click on the 'Install to Engine' button
+* Wait for the download to finish
+* The plugin is now installed
 
 <br><br>
 [**NEXT &nbsp;→**](Manual Installation)
