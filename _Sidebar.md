@@ -2,7 +2,7 @@
 SETUP
 ----------------------------------
 - [Marketplace Installation](Marketplace Installation)
-- [Download and Installation](Download and Installation)
+- [Manual Installation](Manual Installation)
 - [Project Settings](Project Settings)
 
 PLATFORM BUILDS
