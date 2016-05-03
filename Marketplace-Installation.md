@@ -8,5 +8,12 @@
 * Wait for the download to finish
 * The plugin is now installed
 
+Finally, add the following to your project’s **DefaultEngine.ini** file located in the Config folder.  
+
+```
+[Analytics]
+ProviderModuleName=GameAnalytics
+```
+
 <br><br>
 [**NEXT &nbsp;→**](Manual Installation)
