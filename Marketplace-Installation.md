@@ -1,4 +1,4 @@
-##Installation
+##Marketplace Installation
 * Open the Epic Games Launcher
 * Click on Martketplace
 * Search for 'GameAnalytics'
