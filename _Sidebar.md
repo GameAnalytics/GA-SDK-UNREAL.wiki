@@ -1,6 +1,7 @@
 [Home](Home)  
 SETUP
 ----------------------------------
+- [Marketplace Installation](Marketplace Installation)
 - [Download and Installation](Download and Installation)
 - [Project Settings](Project Settings)
 
