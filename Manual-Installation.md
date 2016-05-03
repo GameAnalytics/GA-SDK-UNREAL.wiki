@@ -2,7 +2,7 @@
 Download the latest version of our plugin from this repository.  
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](https://github.com/GameAnalytics/GA-SDK-UNREAL/archive/master.zip) 
 
-##Install Manually
+##Manually Installation
 
 There are 2 ways of installing the plugin manually.
 
