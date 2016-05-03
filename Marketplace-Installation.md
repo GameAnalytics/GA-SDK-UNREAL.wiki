@@ -8,6 +8,17 @@
 * Wait for the download to finish
 * The plugin is now installed
 
+###Verify plugin
+Make sure the Plugin is enabled by clicking Settings &#8594; Plugins.  
+Check Installed &#8594; Analytics for **GameAnalytics** plugin.  
+Check Built-In &#8594; Analytics for enabling the **Analytics Blueprint Library**.  
+
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/installed_ga_plugin_in_editor.png)  
+
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/enable_blueprint_in_editor.png)  
+
+
+###Add GameAanalytics as ProviderModuleName
 Finally, add the following to your project’s **DefaultEngine.ini** file located in the Config folder.  
 
 ```
