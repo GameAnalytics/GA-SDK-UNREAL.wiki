@@ -34,5 +34,11 @@ If you are planning to use the GameAnalytics SDK direct from C++ code you need t
 PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "GameAnalytics" });
 ```
 
+And include the GameAnalytics header file to wherever you are using the SDK:
+
+``` c++
+#include "GameAnalytics.h"
+```
+
 <br><br>
 [**NEXT &nbsp;→**](Manual Installation)
