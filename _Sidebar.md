@@ -21,6 +21,9 @@ ADDING EVENTS
 - [Progression Event](Progression Event)  
 - [Error Event](Error Event)  
 - [Design Event](Design Event)
+
+ADDITIONAL CALLS
+----------------------------------
 - [Set Custom Dimension](Set Custom Dimension)
 - [Set Facebook Id](Set Facebook Id)  
 - [Set Gender](Set Gender)  
