@@ -8,6 +8,7 @@ SETUP
 PLATFORM BUILDS
 ----------------------------------
 - [iOS Build](iOS Build)
+- [Android Build](Android Build)
 
 <!-- - [Android Build](Android Build) -->
 
