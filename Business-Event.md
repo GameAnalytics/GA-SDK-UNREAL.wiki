@@ -44,10 +44,8 @@ autoFetchReceipt | base64 string  |  May replace receipt. Attempts to locate the
 
 Android Fields       | Type    | Description    | Example
 :--------------- | :------ | :------------- | :----------
-signature | base64 string | INAPP_DATA_SIGNATURE.<br>null allowed.<br>
-Read about Android signature [here](http://developer.android.com/google/play/billing/billing_reference.html). | null
-receipt | base64 string | INAPP_PURCHASE_DATA.<br>Nil allowed.<br>
-Read about Android receipt [here](http://developer.android.com/google/play/billing/billing_reference.html). | null
+signature | base64 string | INAPP_DATA_SIGNATURE.<br>null allowed.<br>Read about Android signature [here](http://developer.android.com/google/play/billing/billing_reference.html). | null
+receipt | base64 string | INAPP_PURCHASE_DATA.<br>Nil allowed.<br>Read about Android receipt [here](http://developer.android.com/google/play/billing/billing_reference.html). | null
 
 <br>
 > :information_source:  
