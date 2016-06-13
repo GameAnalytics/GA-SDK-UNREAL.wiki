@@ -15,10 +15,11 @@ Business events are used to track IAP transactions with real money.
 
 Receipt validation is supported for the following stores.
  - **App Store** (iOS)
+ - **Google Play Store** (Android)
 
 A Business event should be set up in Blueprint as shown below.
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_simple_currency_purchase_with_attributes.png?cache=1)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_simple_currency_purchase_with_attributes.png?cache=2)
 
 The Analytics Blueprint Library action used is “Record Simple Currency Purchase with Attributes”.
 
