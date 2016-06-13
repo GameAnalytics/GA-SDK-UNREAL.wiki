@@ -18,6 +18,9 @@ For "Record Event" the Event Name is used to identify the event. Otherwise Attri
 
 The event name is a String which can consist of 1 to 5 segments. Segments are seperated by ':' and segments can have a max length of 32. (e.g. segment1:anotherSegment:gold).
 
+####From C++ code
+gameanalytics::GameAnalytics::addDesignEvent("Enemy:Killed, 3);
+
 <br>
 > :information_source:  
 > For more information on the design event go [here](http://www.gameanalytics.com/docs/ga-data/).
