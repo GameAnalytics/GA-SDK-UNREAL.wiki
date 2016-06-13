@@ -8,9 +8,14 @@ Here is an example of how to set the Facebook Id in Blueprint.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/set_facebook_id.png)
 
-The Analytics Blueprint Library action used to set a custom dimension is “Set User Id".
+The Analytics Blueprint Library action used to set a custom dimension is “Record Event with Attribute”.
 
-User Id must be set to the player's Facebook Id.
+Attribute Name must be set to "facebook". Attribute Value is used for the actual Facebook id.
+
+####From C++ code
+```c++
+gameanalytics::GameAnalytics::setFacebookId("helloWorld");
+```
 
 <!--
 <br>
