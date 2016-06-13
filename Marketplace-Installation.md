@@ -26,5 +26,13 @@ Finally, add the following to your project’s **DefaultEngine.ini** file locate
 ProviderModuleName=GameAnalytics
 ```
 
+
+###Using GameAnalytics direct from C++ code
+If you are planning to use the GameAnalytics SDK direct from C++ code you need to add **GameAnalytics** to **PublicDependencyModuleNames** in your project's *.Build.cs file:
+
+``` c#
+PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "GameAnalytics" });
+```
+
 <br><br>
 [**NEXT &nbsp;→**](Manual Installation)
