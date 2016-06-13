@@ -13,7 +13,9 @@ The Analytics Blueprint Library action used to set a custom dimension is “Reco
 Attribute Name must be set to either "custom1", "custom2" or "custom3". Attribute Value must be set to one of the available values for that custom dimension, defined in the GameAnalytics tab under Project Settings.
 
 ####From C++ code
+```c++
 gameanalytics::GameAnalytics::setCustomDimension01("fish");
+```
 
 <br>
 > :information_source: <br>
