@@ -12,7 +12,7 @@ PLATFORM BUILDS
 
 <!-- - [Android Build](Android Build) -->
 
-BLUEPRINT
+ADDING EVENTS
 ----------------------------------
 - [About](About Events)
 - [Start Session](Start Session)  
