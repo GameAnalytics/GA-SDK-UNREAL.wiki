@@ -37,6 +37,17 @@ During gameplay it is possible to set values for 3 different custom dimensions. 
 When submitting resource events you specify a **resource currency** and **resource item type**. It is needed to specify a whitelist for each of these. You cannot submit a resource event using other values than specified here.
 
 <br>
+######Use custom id
+The SDK will automatically generate a user id and this is perfectly fine for almost all cases. Sometimes it is useful to supply this user_id manually - for example if you download raw data for processing and need to match your internal user id (could be a database index on your user table) to the data collected through GameAnalytics. 
+
+Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime.
+
+Use the following piece of code to set the custom user id:
+``` c++
+ gameanalytics::GameAnalytics::configureUserId("user1234567879");
+```
+
+<br>
 ######Info Log Build
 The **info log** will output basic information about what is happening when your game is built for native.
 
