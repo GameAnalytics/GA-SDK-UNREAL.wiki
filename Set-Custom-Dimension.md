@@ -2,6 +2,8 @@
 
 Sets one of three custom dimensions. The value used must be defined in the GameAnalytics tab under Project Settings.
 
+####Blueprint
+
 Here is an example of how to set a custom dimension in Blueprint.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_event_with_attribute_custom.png)
@@ -9,6 +11,9 @@ Here is an example of how to set a custom dimension in Blueprint.
 The Analytics Blueprint Library action used to set a custom dimension is “Record Event with Attribute”.
 
 Attribute Name must be set to either "custom1", "custom2" or "custom3". Attribute Value must be set to one of the available values for that custom dimension, defined in the GameAnalytics tab under Project Settings.
+
+####From C++ code
+gameanalytics::GameAnalytics::setCustomDimension01("fish");
 
 <br>
 > :information_source: <br>
