@@ -17,7 +17,9 @@ Receipt validation is supported for the following stores.
  - **App Store** (iOS)
  - **Google Play Store** (Android)
 
-A Business event should be set up in Blueprint as shown below.
+####Blueprint
+
+A Business event should be set up in Blueprint as shown below (Android used in example).
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_simple_currency_purchase_with_attributes.png?cache=2)
 
@@ -46,6 +48,18 @@ Android Fields       | Type    | Description    | Example
 :--------------- | :------ | :------------- | :----------
 signature | base64 string | INAPP_DATA_SIGNATURE.<br>null allowed.<br>Read about Android signature [here](http://developer.android.com/google/play/billing/billing_reference.html). | null
 receipt | base64 string | INAPP_PURCHASE_DATA.<br>Nil allowed.<br>Read about Android receipt [here](http://developer.android.com/google/play/billing/billing_reference.html). | null
+
+####From C++ code
+
+**iOS:**
+```c++
+gameanalytics::GameAnalytics::addBusinessEvent("USD", 99, "coinPack", "coinPack100", "shop", "testReceipt")
+```
+
+**Android:**
+```c++
+gameanalytics::GameAnalytics::addBusinessEvent("USD", 99, "coinPack", "coinPack100", "shop", "testReceipt", "testSignature")
+```
 
 <br>
 > :information_source:  
