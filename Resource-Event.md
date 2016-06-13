@@ -2,9 +2,11 @@
 
 Resources events are used to track your in-game economy. From setting up the event you will be able to see three types of events in the tool. Flow, the total balance from currency spent and rewarded. Sink is all currency spent on items, and lastly source, being all currency rewarded in game.
 
+####Blueprint
+
 A Resource event should be set up in Blueprint as shown below.
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_simple_item_purchase_with_attributes.png)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_simple_item_purchase_with_attributes.png?cache=1)
 
 The Analytics Blueprint Library action used is “Record Simple Item Purchase with Attributes”.
 
@@ -16,8 +18,12 @@ Field        | Type    | Required  | Description
 ------------ | ------- | --------- | -------------
 flowType     | enum    | yes       | Add (source) or substract (sink) resource.
 currency     | string  | yes       | One of the available currencies set in Project Settings for the GameAnalytics plugin.<br>This string can only contain [A-Za-z] characters.
-amount       | float   | yes       | Amount sourced or sinked.
 itemType     | string  | yes       | One of the available item types set in Project Settings for the GameAnalytics plugin.
+
+####From C++ code
+```c++
+gameanalytics::GameAnalytics::addResourceEvent(gameanalytics::EGAResourceFlowType::sink, "gold", 1, "boost", "rainbowBoost");
+```
 
 <br>
 > :warning:<br>
