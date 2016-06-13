@@ -2,9 +2,13 @@
 
 Used to track any type of design event that you want to measure, f.x. GUI elements or tutorial steps. Custom dimensions are not supported for design events.
 
-Here are two examples of how to set up Design events in Blueprint.
+####Blueprint
+
+Here are three examples of how to set up Design events in Blueprint.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_event.png)
+
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_event_with_attribute.png)
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/record_event_with_attributes.png)
 
