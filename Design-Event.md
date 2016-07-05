@@ -20,7 +20,7 @@ The event name is a String which can consist of 1 to 5 segments. Segments are se
 
 ####From C++ code
 ```c++
-gameanalytics::GameAnalytics::addDesignEvent("Enemy:Killed, 3);
+gameanalytics::unreal::GameAnalytics::addDesignEvent("Enemy:Killed, 3);
 ```
 
 <br>
