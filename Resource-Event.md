@@ -22,7 +22,7 @@ itemType     | string  | yes       | One of the available item types set in Proj
 
 ####From C++ code
 ```c++
-gameanalytics::unreal::GameAnalytics::addResourceEvent(gameanalytics::EGAResourceFlowType::sink, "gold", 1, "boost", "rainbowBoost");
+gameanalytics::unreal::GameAnalytics::addResourceEvent(gameanalytics::unreal::EGAResourceFlowType::sink, "gold", 1, "boost", "rainbowBoost");
 ```
 
 <br>
