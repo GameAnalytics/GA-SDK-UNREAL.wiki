@@ -53,12 +53,16 @@ receipt | base64 string | INAPP_PURCHASE_DATA.<br>Nil allowed.<br>Read about And
 
 **iOS:**
 ```c++
+#if PLATFORM_IOS
 gameanalytics::unreal::GameAnalytics::addBusinessEvent("USD", 99, "coinPack", "coinPack100", "shop", "testReceipt");
+#endif
 ```
 
 **Android:**
 ```c++
+#if PLATFORM_ANDROID
 gameanalytics::unreal::GameAnalytics::addBusinessEvent("USD", 99, "coinPack", "coinPack100", "shop", "testReceipt", "testSignature");
+#endif
 ```
 
 **Windows an Mac:**
