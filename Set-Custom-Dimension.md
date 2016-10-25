@@ -14,7 +14,7 @@ Attribute Name must be set to either "custom1", "custom2" or "custom3". Attribut
 
 ####From C++ code
 ```c++
-gameanalytics::GameAnalytics::setCustomDimension01("fish");
+UGameAnalytics::setCustomDimension01("fish");
 ```
 
 <br>
