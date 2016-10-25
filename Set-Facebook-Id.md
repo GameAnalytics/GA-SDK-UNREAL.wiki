@@ -14,7 +14,7 @@ Attribute Name must be set to "facebook". Attribute Value is used for the actual
 
 ####From C++ code
 ```c++
-gameanalytics::GameAnalytics::setFacebookId("helloWorld");
+UGameAnalytics::setFacebookId("helloWorld");
 ```
 
 <!--
