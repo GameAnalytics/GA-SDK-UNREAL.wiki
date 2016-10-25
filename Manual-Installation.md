@@ -52,10 +52,11 @@ ProviderModuleName=GameAnalytics
 ``` 
 
 ###Using GameAnalytics direct from C++ code
-If you are planning to use the GameAnalytics SDK direct from C++ code you need to add **GameAnalytics** to **PublicDependencyModuleNames** in your project's *.Build.cs file:
+If you are planning to use the GameAnalytics SDK direct from C++ code you need to add **GameAnalytics** to **PrivateDependencyModuleNames** and **PrivateIncludePathModuleNames** in your project's *.Build.cs file:
 
 ``` c#
-PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "GameAnalytics" });
+PrivateDependencyModuleNames.AddRange(new string[] { "GameAnalytics" });
+PrivateIncludePathModuleNames.AddRange(new string[] { "GameAnalytics" });
 ```
 
 And include the GameAnalytics header file to wherever you are using the SDK:
