@@ -65,7 +65,7 @@ UGameAnalytics::addBusinessEvent("USD", 99, "coinPack", "coinPack100", "shop", "
 #endif
 ```
 
-**Windows an Mac:**
+**All platforms:**
 ```c++
 UGameAnalytics::addBusinessEvent("USD", 99, "coinPack", "coinPack100", "shop");
 ```
