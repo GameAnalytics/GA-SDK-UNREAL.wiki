@@ -44,7 +44,7 @@ Note that if you introduce this into a game that is already deployed (using the 
 
 Use the following piece of code to set the custom user id:
 ``` c++
- gameanalytics::GameAnalytics::configureUserId("user1234567879");
+ UGameAnalytics::configureUserId("user1234567879");
 ```
 Or via Blueprint like this:
 
