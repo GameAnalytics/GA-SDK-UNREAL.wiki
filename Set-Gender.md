@@ -14,7 +14,7 @@ Gender must be set to the player's gender (allowed values are "male" or "female"
 
 ####From C++ code
 ```c++
-gameanalytics::GameAnalytics::setGender(gameanalytics::EGAGender::male);
+UGameAnalytics::setGender(gameanalytics::EGAGender::male);
 ```
 
 <!--
