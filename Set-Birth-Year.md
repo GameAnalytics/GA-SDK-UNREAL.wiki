@@ -14,7 +14,7 @@ Age must be set to the player's birth year (f.x. 1984).
 
 ####From C++ code
 ```c++
-gameanalytics::GameAnalytics::setBirthYear(1984);
+UGameAnalytics::setBirthYear(1984);
 ```
 
 <!--
