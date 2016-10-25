@@ -24,7 +24,7 @@ The Attributes array may contain an Analytics Event Attribute named "value", wit
 
 ####From C++ code
 ```c++
-UGameAnalytics::addProgressionEvent(gameanalytics::unreal::EGAProgressionStatus::start, "level", "wildWest", "day1", 3)
+UGameAnalytics::addProgressionEvent(EGAProgressionStatus::start, "level", "wildWest", "day1", 3)
 ```
 
 <br>
