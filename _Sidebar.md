@@ -9,8 +9,7 @@ PLATFORM BUILDS
 ----------------------------------
 - [iOS Build](iOS Build)
 - [Android Build](Android Build)
-
-<!-- - [Android Build](Android Build) -->
+- [HTML5 Build](HTML5 Build)
 
 ADDING EVENTS
 ----------------------------------
