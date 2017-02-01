@@ -16,7 +16,7 @@ The Attributes array should contain an Analytics Event Attribute named "message"
 
 ####From C++ code
 ```c++
-UGameAnalytics::addErrorEvent(EGAErrorSeverity::warning, "crazyHighScore);
+UGameAnalytics::addErrorEvent(EGAErrorSeverity::warning, "crazyHighScore");
 ```
 
 <br>
