@@ -10,11 +10,12 @@ Here is an example of how to set a custom dimension in Blueprint.
 
 The Analytics Blueprint Library action used to set a custom dimension is “Record Event with Attribute”.
 
-Attribute Name must be set to either "custom1", "custom2" or "custom3". Attribute Value must be set to one of the available values for that custom dimension, defined in the GameAnalytics tab under Project Settings.
+Attribute Name must be set to either "custom1", "custom2" or "custom3". Attribute Value must be set to one of the available values for that custom dimension, defined in the GameAnalytics tab under Project Settings. To reset any of the current custom dimensions just set it to empty string.
 
 ####From C++ code
 ```c++
-UGameAnalytics::setCustomDimension01("fish");
+UGameAnalytics::setCustomDimension01("fish"); // set custom dimension 1 to 'fish'
+UGameAnalytics::setCustomDimension01(""); // reset custom dimension 1
 ```
 
 <br>
