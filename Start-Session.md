@@ -9,5 +9,8 @@ Note that you should call this action before sending any events.
 > :information_source:  
 > The Start Session action alone is enough to track general user metrics such as DAU (Daily Active Users), MAU (Monthly Active Users), Retention, etc.
 
+>:warning: <br>
+> The SDK should only be initialised via the blueprints. Initialisation via code is not available.
+
 <br><br>
 [**NEXT &nbsp;→**](Business Event)
