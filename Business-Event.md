@@ -44,10 +44,23 @@ iOS Fields       | Type    | Description    | Example
 receipt          | base64 string  | The App Store receipt. Nil allowed.<br>Read about App Store receipt [here](https://developer.apple.com/library/ios/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html). | null
 autoFetchReceipt | base64 string  |  May replace receipt. Attempts to locate the latest receipt in iOS native code and submit the event if found. iOS7+ only. | true
 
-Android Fields       | Type    | Description    | Example
-:--------------- | :------ | :------------- | :----------
-signature | base64 string | INAPP_DATA_SIGNATURE.<br>null allowed.<br>Read about Android signature [here](http://developer.android.com/google/play/billing/billing_reference.html). | null
-receipt | base64 string | INAPP_PURCHASE_DATA.<br>Nil allowed.<br>Read about Android receipt [here](http://developer.android.com/google/play/billing/billing_reference.html). | null
+Android Fields       | Type    | Description    
+:--------------- | :------ | :------------- 
+signature | base64 string | INAPP_DATA_SIGNATURE.<br>null allowed.<br>Read about Android signature [here](http://developer.android.com/google/play/billing/billing_reference.html). 
+receipt | base64 string | INAPP_PURCHASE_DATA.<br>Nil allowed.<br>Read about Android receipt [here](http://developer.android.com/google/play/billing/billing_reference.html). 
+
+###Android receipt json schema
+
+```
+{
+    "orderId": "<order_id>",
+    "packageName": "<package_name>",
+    "productId": "<product_id>",
+    "purchaseTime": 1484080095335,
+    "purchaseState": 0,
+    "purchaseToken": "<purchase_token>"
+}
+```
 
 ####From C++ code
 
