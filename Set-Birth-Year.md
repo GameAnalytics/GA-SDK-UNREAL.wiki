@@ -1,8 +1,8 @@
-##Set Birth Year
+## Set Birth Year
 
 If your game has information about the player's birth year you can submit this to GameAnalytics. You will then be able to get additional information about the types of players which play your game.
 
-####Blueprint
+#### Blueprint
 
 Here is an example of how to set the player's birth year in Blueprint.
 
@@ -12,13 +12,13 @@ The Analytics Blueprint Library action used to set a custom dimension is “Set 
 
 Age must be set to the player's birth year (f.x. 1984).
 
-####From C++ code
+#### From C++ code
 ```c++
 UGameAnalytics::setBirthYear(1984);
 ```
 
 <!--
-<br>
+ 
 > :information_source:  
 > For more information on tracking player age go here link.
 -->
