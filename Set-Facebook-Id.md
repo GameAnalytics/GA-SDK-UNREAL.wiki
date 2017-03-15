@@ -1,8 +1,8 @@
-##Set Facebook Id
+## Set Facebook Id
 
 If your game has Facebook integration you can submit the Facebook Id to GameAnalytics. You will then be able to get additional information about the types of players which play your game.
 
-####Blueprint
+#### Blueprint
 
 Here is an example of how to set the Facebook Id in Blueprint.
 
@@ -12,16 +12,16 @@ The Analytics Blueprint Library action used to set a custom dimension is “Reco
 
 Attribute Name must be set to "facebook". Attribute Value is used for the actual Facebook id.
 
-####From C++ code
+#### From C++ code
 ```c++
 UGameAnalytics::setFacebookId("helloWorld");
 ```
 
 <!--
-<br>
+ 
 > :information_source:  
 > For more information on using the Facebook Id go here link.
 -->
 
-<br><br>
-[**NEXT &nbsp;→**](Set Gender)
+ 
+[**NEXT &nbsp;→**](Set-Gender)
