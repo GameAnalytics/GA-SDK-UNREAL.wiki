@@ -1,8 +1,8 @@
-##Design Events
+## Design Events
 
 Used to track any type of design event that you want to measure, f.x. GUI elements or tutorial steps. Custom dimensions are not supported for design events.
 
-####Blueprint
+#### Blueprint
 
 Here are three examples of how to set up Design events in Blueprint.
 
@@ -18,14 +18,13 @@ For "Record Event" the Event Name is used to identify the event. Otherwise Attri
 
 The event name is a String which can consist of 1 to 5 segments. Segments are seperated by ':' and segments can have a max length of 32. (e.g. segment1:anotherSegment:gold).
 
-####From C++ code
+#### From C++ code
 ```c++
 UGameAnalytics::addDesignEvent("Enemy:Killed", 3);
 ```
 
-<br>
+ 
 > :information_source:  
 > For more information on the design event go [here](http://www.gameanalytics.com/docs/ga-data/).
-
-<br><br>
-[**NEXT &nbsp;→**](Set Custom Dimension)
+ 
+[**NEXT &nbsp;→**](Set-Custom-Dimension)
