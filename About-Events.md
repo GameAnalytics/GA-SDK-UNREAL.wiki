@@ -12,10 +12,10 @@ But also provide more flexibility in the **design** event.
 
 Games are different and therefore the events that will make sense will be different.  
 
-<br>
+ 
 > :information_source:  
-> Read more about events [here](http://www.gameanalytics.com/docs/ga-data/).<br>
+> Read more about events [here](http://www.gameanalytics.com/docs/ga-data/). 
 > You will get the most benefit of GameAnalytics when understanding **what** and **how** to track.
 
-<br><br>
-[**NEXT &nbsp;→**](Start Session)
+ 
+[**NEXT &nbsp;→**](Start-Session)
