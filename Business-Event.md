@@ -1,4 +1,4 @@
-##Business Events
+## Business Events
 
 Business events are used to track IAP transactions with real money.
 
@@ -9,7 +9,7 @@ Business events are used to track IAP transactions with real money.
 > GameAnalytics provide the option of **receipt validation** for each purchase sent to GA servers. This process can ensure that revenue metrics reflect the actual spending in your game.
 
 <!--
->:information_source: <br>
+>:information_source:  
 > For more information on purchase validation read [here](www.gameanalytics.com) TODO. 
 -->
 
@@ -17,7 +17,7 @@ Receipt validation is supported for the following stores.
  - **App Store** (iOS)
  - **Google Play Store** (Android)
 
-####Blueprint
+#### Blueprint
 
 A Business event should be set up in Blueprint as shown below (Android used in example).
 
@@ -37,19 +37,19 @@ itemType         | string  | The type / category of the item. | GoldPacks
 itemId           | string  | Specific item bought. | 1000GoldPack
 cartType         | string  | The game location of the purchase. | EndOfLevel
 
-<br>
+ 
 
 iOS Fields       | Type    | Description    | Example
 :--------------- | :------ | :------------- | :----------
-receipt          | base64 string  | The App Store receipt. Nil allowed.<br>Read about App Store receipt [here](https://developer.apple.com/library/ios/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html). | null
+receipt          | base64 string  | The App Store receipt. Nil allowed. Read about App Store receipt [here](https://developer.apple.com/library/ios/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html). | null
 autoFetchReceipt | base64 string  |  May replace receipt. Attempts to locate the latest receipt in iOS native code and submit the event if found. iOS7+ only. | true
 
 Android Fields       | Type    | Description    
 :--------------- | :------ | :------------- 
-signature | base64 string | INAPP_DATA_SIGNATURE.<br>null allowed.<br>Read about Android signature [here](http://developer.android.com/google/play/billing/billing_reference.html). 
-receipt | base64 string | INAPP_PURCHASE_DATA.<br>Nil allowed.<br>Read about Android receipt [here](http://developer.android.com/google/play/billing/billing_reference.html). 
+signature | base64 string | INAPP_DATA_SIGNATURE.null allowed.Read about Android signature [here](http://developer.android.com/google/play/billing/billing_reference.html). 
+receipt | base64 string | INAPP_PURCHASE_DATA.Nil allowed.Read about Android receipt [here](http://developer.android.com/google/play/billing/billing_reference.html). 
 
-###Android receipt json schema
+### Android receipt json schema
 
 ```
 {
@@ -62,7 +62,7 @@ receipt | base64 string | INAPP_PURCHASE_DATA.<br>Nil allowed.<br>Read about And
 }
 ```
 
-####From C++ code
+#### From C++ code
 
 **iOS:**
 ```c++
@@ -83,9 +83,9 @@ UGameAnalytics::addBusinessEvent("USD", 99, "coinPack", "coinPack100", "shop", "
 UGameAnalytics::addBusinessEvent("USD", 99, "coinPack", "coinPack100", "shop");
 ```
 
-<br>
+
 > :information_source:  
 > Read more information about the business event [here](http://www.gameanalytics.com/docs/ga-data/).
 
-<br><br>
-[**NEXT &nbsp;→**](Resource Event)
+ 
+[**NEXT &nbsp;→**](Resource-Event)
