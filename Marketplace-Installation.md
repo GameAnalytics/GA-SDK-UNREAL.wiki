@@ -1,4 +1,4 @@
-##Marketplace Installation
+## Marketplace Installation
 * Open the Epic Games Launcher
 * Click on Marketplace
 * Search for **GameAnalytics**
@@ -8,7 +8,7 @@
 * Wait for the download to finish
 * The plugin is now installed
 
-###Verify plugin
+### Verify plugin
 Make sure the Plugin is enabled by clicking Settings &#8594; Plugins.  
 Check Installed &#8594; Analytics for **GameAnalytics** plugin.  
 Check Built-In &#8594; Analytics for enabling the **Analytics Blueprint Library**.  
@@ -18,7 +18,7 @@ Check Built-In &#8594; Analytics for enabling the **Analytics Blueprint Library*
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/enable_blueprint_in_editor.png)  
 
 
-###Add GameAanalytics as ProviderModuleName
+### Add GameAanalytics as ProviderModuleName
 Finally, add the following to your project’s **DefaultEngine.ini** file located in the Config folder.  
 
 ```
@@ -41,5 +41,5 @@ And include the GameAnalytics header file to wherever you are using the SDK:
 #include "GameAnalytics.h"
 ```
 
-<br><br>
-[**NEXT &nbsp;→**](Manual Installation)
+  
+[**NEXT &nbsp;→**](Manual-Installation)
