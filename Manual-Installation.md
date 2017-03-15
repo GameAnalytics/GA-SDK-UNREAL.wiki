@@ -1,8 +1,8 @@
-##Download
+## Download
 Download the latest version of our plugin from this repository.  
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](https://github.com/GameAnalytics/GA-SDK-UNREAL/archive/master.zip) 
 
-##Manual Installation
+## Manual Installation
 
 There are 2 ways of installing the plugin manually.
 
@@ -11,7 +11,7 @@ There are 2 ways of installing the plugin manually.
 
 For guidelines on how to install the plugin though Marketplace click [here](Marketplace Installation)
 
-####Integrating into the engine full source version (editor compiling)
+#### Integrating into the engine full source version (editor compiling)
 
 When using the full source version you compile the Unreal Editor yourself. It is possible to add the plugin at this stage to be **part of the engine** and available for all projects created using that compiled version.   
 
@@ -21,8 +21,8 @@ To do this navigate to your Unreal Engine 4 directory and place the **GameAnalyt
 
 Then compile the Engine Editor and the plugin is available.  
 
-<br>
-####Installing into a specific project (using pre-compiled editor)
+ 
+#### Installing into a specific project (using pre-compiled editor)
 A pre-compiled editor can be downloaded through the [Epic Games Launcher](https://www.unrealengine.com/) or built from source. When GameAnalytics is not part of the editor it needs to be **added to the specific project**.
 
 Add the **GameAnalytics** folder to a **\Plugins** subfolder in your **specific project** folder. If this **Plugins** subfolder doesn't exist then create one.
@@ -32,8 +32,8 @@ Finally compile the project.
 > :information_source:  
 > The project has to be a C++ project for the plugin to work.  
 
-<br>
-####Activating the plugin
+ 
+#### Activating the plugin
 
 - Restart the Unreal Editor
 - Open the Plugins menu (Window > Plugins)
@@ -51,7 +51,7 @@ Finally, add the following to your project’s **DefaultEngine.ini** file locate
 ProviderModuleName=GameAnalytics
 ``` 
 
-###Using GameAnalytics direct from C++ code
+### Using GameAnalytics direct from C++ code
 If you are planning to use the GameAnalytics SDK direct from C++ code you need to add **GameAnalytics** to **PrivateDependencyModuleNames** and **PrivateIncludePathModuleNames** in your project's *.Build.cs file:
 
 ``` c#
@@ -65,5 +65,5 @@ And include the GameAnalytics header file to wherever you are using the SDK:
 #include "GameAnalytics.h"
 ``` 
 
-<br><br>
-[**NEXT &nbsp;→**](Project Settings)
+ 
+[**NEXT &nbsp;→**](Project-Settings)
