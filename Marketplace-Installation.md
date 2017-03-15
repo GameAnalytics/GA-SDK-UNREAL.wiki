@@ -27,7 +27,7 @@ ProviderModuleName=GameAnalytics
 ```
 
 
-###Using GameAnalytics direct from C++ code
+### Using GameAnalytics direct from C++ code
 If you are planning to use the GameAnalytics SDK direct from C++ code you need to add **GameAnalytics** to **PrivateDependencyModuleNames** and **PrivateIncludePathModuleNames** in your project's *.Build.cs file:
 
 ``` c#
