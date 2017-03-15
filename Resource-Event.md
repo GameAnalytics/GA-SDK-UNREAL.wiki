@@ -17,10 +17,10 @@ The Attributes array should contain the following Analytics Event Attributes:
 Field        | Type    | Required  | Description
 ------------ | ------- | --------- | -------------
 flowType     | enum    | yes       | Add (source) or substract (sink) resource.
-currency     | string  | yes       | One of the available currencies set in Project Settings for the GameAnalytics plugin.<br>This string can only contain [A-Za-z] characters.
+currency     | string  | yes       | One of the available currencies set in Project Settings for the GameAnalytics plugin. This string can only contain [A-Za-z] characters.
 itemType     | string  | yes       | One of the available item types set in Project Settings for the GameAnalytics plugin.
 
-####From C++ code
+#### From C++ code
 ```c++
 UGameAnalytics::addResourceEvent(EGAResourceFlowType::sink, "gold", 1, "boost", "rainbowBoost");
 ```
