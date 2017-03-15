@@ -1,8 +1,8 @@
-##Progression Events
+## Progression Events
 
 Progression events are used to measure player progression in the game. They follow a 3 tier hierarchy structure (world, level and phase) to indicate a player's path or place.
 
-####Blueprint
+#### Blueprint
 
 A Business event should be set up in Blueprint as shown below.
 
@@ -22,15 +22,15 @@ progression03        | string   | no        | 3rd progression (e.g. phase01).
 
 The Attributes array may contain an Analytics Event Attribute named "value", with an integer (can be used to track the player's score).
 
-####From C++ code
+#### From C++ code
 ```c++
 UGameAnalytics::addProgressionEvent(EGAProgressionStatus::start, "level", "wildWest", "day1");
 UGameAnalytics::addProgressionEvent(EGAProgressionStatus::complete, "level", "wildWest", "day1", 3);
 ```
 
-<br>
+ 
 > :information_source:  
 > For more information on the progression event go [here](http://www.gameanalytics.com/docs/ga-data/).
 
-<br><br>
-[**NEXT &nbsp;→**](Error Event)
+ 
+[**NEXT &nbsp;→**](Error-Event)
