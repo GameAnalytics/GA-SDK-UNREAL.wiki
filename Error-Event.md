@@ -1,8 +1,8 @@
-##Error Events
+## Error Events
 
 Used to track custom error events in the game. You can group the events by severity level and attach a message.
 
-####Blueprint
+#### Blueprint
 
 An Error event should be set up in Blueprint as shown below.
 
@@ -14,14 +14,14 @@ Error should be set to the severity of the error recorded (must be "debug", "inf
 
 The Attributes array should contain an Analytics Event Attribute named "message" with additional error information.
 
-####From C++ code
+#### From C++ code
 ```c++
 UGameAnalytics::addErrorEvent(EGAErrorSeverity::warning, "crazyHighScore");
 ```
 
-<br>
+ 
 > :information_source:  
 > For more information on the error event go [here](http://www.gameanalytics.com/docs/ga-data/).
 
-<br><br>
-[**NEXT &nbsp;→**](Design Event)
+ 
+[**NEXT &nbsp;→**](Design-Event)
