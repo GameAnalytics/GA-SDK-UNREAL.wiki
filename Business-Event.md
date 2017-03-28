@@ -83,7 +83,7 @@ UGameAnalytics::addBusinessEvent("USD", 99, "coinPack", "coinPack100", "shop", "
 UGameAnalytics::addBusinessEvent("USD", 99, "coinPack", "coinPack100", "shop");
 ```
 
-## How to get receipts using SDKBOX IAP (Android and iOS)
+## How to get receipts using SDKBOX Unreal IAP (Android and iOS)
 Make sure you have enabled user side verification:
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/iap_verification.png)
