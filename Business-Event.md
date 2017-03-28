@@ -83,6 +83,20 @@ UGameAnalytics::addBusinessEvent("USD", 99, "coinPack", "coinPack100", "shop", "
 UGameAnalytics::addBusinessEvent("USD", 99, "coinPack", "coinPack100", "shop");
 ```
 
+## How to get receipts using SDKBOX IAP (Android and iOS)
+Make sure you have enabled user side verification:
+
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/iap_verification.png)
+
+Here is how to get receipts and to use to send business events so they get marked as valid events:
+
+#### Android
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/iap_android.png)
+
+#### iOS
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unreal/iap_ios.png)
+
+So on Android **receiptCipheredPayload** contains the signature needed for the business events and iOS **receiptCipheredPayload** is the receipt.
 
 > :information_source:  
 > Read more information about the business event [here](http://www.gameanalytics.com/docs/ga-data/).
