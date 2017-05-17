@@ -26,6 +26,9 @@ The Attributes array may contain an Analytics Event Attribute named "value", wit
 ```c++
 UGameAnalytics::addProgressionEvent(EGAProgressionStatus::start, "level", "wildWest", "day1");
 UGameAnalytics::addProgressionEvent(EGAProgressionStatus::complete, "level", "wildWest", "day1", 3);
+
+//example of progression event without using progression02 nor progression03
+UGameAnalytics::addProgressionEvent(EGAProgressionStatus::complete, "level1", "", "", 3);
 ```
 
  
