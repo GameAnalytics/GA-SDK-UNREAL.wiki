@@ -65,5 +65,13 @@ And include the GameAnalytics header file to wherever you are using the SDK:
 #include "GameAnalytics.h"
 ``` 
 
+### Compile errors on Unreal Engine v4.15.x
+To fix compile warnings in v4.16 there are some breaking changes is you are still using v4.15. Here is how to fix these errors:
+
+#### GameAnalyics.Build.cs
+Change `public GameAnalytics(ReadOnlyTargetRules Target) : base(Target)` to `public GameAnalytics(TargetInfo Target)`
+
+#### GameAnalyicsEditor.Build.cs
+Change `public GameAnalyicsEditor(ReadOnlyTargetRules Target) : base(Target)` to `public GameAnalyicsEditor(TargetInfo Target)`
  
 [**NEXT &nbsp;→**](Project-Settings)
