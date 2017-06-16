@@ -9,7 +9,7 @@ There are 2 ways of installing the plugin manually.
 - Integrating into the engine **full source version** (editor compiling)
 - Installing into a **specific project** (using pre-compiled editor)  
 
-For guidelines on how to install the plugin though Marketplace click [here](Marketplace Installation)
+For guidelines on how to install the plugin though Marketplace click [here](Marketplace-Installation)
 
 #### Integrating into the engine full source version (editor compiling)
 
