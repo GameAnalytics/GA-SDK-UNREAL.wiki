@@ -66,7 +66,7 @@ And include the GameAnalytics header file to wherever you are using the SDK:
 ``` 
 
 ### Compile errors on Unreal Engine v4.15.x
-To fix compile warnings in v4.16 there are some breaking changes is you are still using v4.15. Here is how to fix these errors:
+To make our plugin compliant with v4.16+ we had to use some Unreal classes that result in compile errors when using v4.15. Here is how to fix these errors:
 
 #### GameAnalyics.Build.cs
 Change `public GameAnalytics(ReadOnlyTargetRules Target) : base(Target)` to `public GameAnalytics(TargetInfo Target)`
